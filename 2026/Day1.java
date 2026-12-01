@@ -83,6 +83,14 @@ public class Day1 {
         System.out.println(third);
         System.out.println(first * second * third);
 
+        for (int i = 0; i < nums.length; i++) {
+            if (nums[i] < 3 && nums[i] > 0) {
+                System.out.println(i + " " + nums[i]);
+            }
+        }
+
+        System.out.println(567 * 606 * 856);
+
         // ArrayList<Integer> nums = populate();
         // System.out.println(nums);
         // int first = mode(nums);
